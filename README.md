@@ -1075,7 +1075,7 @@ algorithms, knowledgebase and AI technology.
 * [Yandex Images](https://www.yandex.com/images)
 
 ## [↑](#-table-of-contents) Image Analysis
-
+* [c2pa-chain-reader](https://github.com/stevenzheng1990/c2pa-chain-reader) - Open-source library and in-browser tool that reads every C2PA manifest in an image, not only the active one, so an AI label written by the generator is still found after an editor re-saves the file. Nothing is uploaded.
 * [ChronoVerify](https://chronoverify.com) - API and free web tool that reads EXIF and XMP, validates C2PA Content Credentials against official trust lists, and runs classical pixel forensics, returning one typed verdict for any image.
 * [DiffChecker](https://www.diffchecker.com/image-diff/)
 * [EXIFEditor.io](https://exifeditor.io) - In-browser EXIF image metadata editor, viewer, and analysis tool.
